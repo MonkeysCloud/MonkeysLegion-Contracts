@@ -1,0 +1,51 @@
+{
+    "name": "monkeyscloud/monkeyslegion-contracts",
+    "description": "Lightweight contracts (interfaces & abstract bases) for the MonkeysLegion framework — zero framework coupling.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "monkeyslegion",
+        "contracts",
+        "interfaces",
+        "service-provider",
+        "di"
+    ],
+    "authors": [
+        {
+            "name": "MonkeysCloud Team",
+            "email": "jorge@monkeys.cloud",
+            "homepage": "https://monkeyslegion.com",
+            "role": "Developer"
+        }
+    ],
+    "homepage": "https://github.com/MonkeysCloud/MonkeysLegion-Contracts",
+    "support": {
+        "issues": "https://github.com/MonkeysCloud/MonkeysLegion-Contracts/issues",
+        "source": "https://github.com/MonkeysCloud/MonkeysLegion-Contracts"
+    },
+    "require": {
+        "php": "^8.4",
+        "psr/container": "^2.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "MonkeysLegion\\Contracts\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "MonkeysLegion\\Contracts\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-main": "2.0.x-dev"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
